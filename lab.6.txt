@@ -48,7 +48,7 @@ if (isset($_POST['submit'])) {
 
 <?php 
 
-    $a = array("Name"=>"deepak","City"=>"Rajkot"); 
+    $a = array("Name"=>"PRASHANTH","City"=>"Rajkot"); 
     print_r(array_change_key_case($a, CASE_LOWER)); 
 
 ?>
